@@ -62,7 +62,7 @@
 <title>InazumaSurvivor</title>
   <link rel="icon" type="image/png" href="assets/favicon.png?v=1">
   <link rel="apple-touch-icon" href="assets/icon-192.png?v=1">
-<link rel="stylesheet" href="style.css?v=223">
+<link rel="stylesheet" href="style.css?v=233">
 </head>
 <body>
   <div id="rotate-overlay" class="rotate-overlay"><div class="rot-box"><div class="rot-phone"></div><b>Gira el móvil</b><small class="rot-want-p">Elegiste jugar en vertical</small><small class="rot-want-l">Elegiste jugar en horizontal</small><small>Puedes cambiarlo en Ajustes · Orientación</small></div></div>
@@ -168,18 +168,13 @@
         <span title="Monedas"><img class="shop-coin-ico" alt=""><b id="shop-coins">0</b></span>
         <span title="Tickets amarillos"><img class="px-mini tk-y" alt=""><b id="shop-tk-y">0</b></span>
         <span title="Tickets morados"><img class="px-mini tk-p" alt=""><b id="shop-tk-p">0</b></span>
+        <span id="shop-fichas" class="shop-fichas"></span>
       </div>
     </header>
+    <div id="shop-pick" class="shop-pick"></div>
+    <div id="gacha-panel" class="gacha-panel"></div>
     <div id="shop-qty" class="shop-qty"></div>
     <div class="shop-shelf">
-      <div class="shop-slot slot-yellow">
-        <div class="shop-tag">Sobre dorado</div>
-        <div class="shop-pedestal"><div id="pack-yellow-art" class="pk-pack pk-yellow"></div></div>
-        <ul id="pack-yellow-odds" class="shop-odds"></ul>
-        <div class="shop-own">Tienes <img class="px-mini tk-y" alt=""> <b id="pack-yellow-tk">0</b></div>
-        <button id="btn-pack-yellow-tk" class="shop-btn shop-btn-y">Canjear 1 <img class="px-mini tk-y" alt=""></button>
-        <button id="btn-pack-yellow-coin" class="shop-btn shop-btn-c">Comprar</button>
-      </div>
       <div class="shop-slot slot-blue">
         <div class="shop-tag">Sobre azul</div>
         <div class="shop-pedestal"><div id="pack-blue-art" class="pk-pack pk-blue"></div></div>
@@ -187,6 +182,14 @@
         <div class="shop-own">Tienes <img class="px-mini tk-y" alt=""> <b id="pack-blue-tk">0</b></div>
         <button id="btn-pack-blue-tk" class="shop-btn shop-btn-b">Canjear 3 <img class="px-mini tk-y" alt=""></button>
         <button id="btn-pack-blue-coin" class="shop-btn shop-btn-c">Comprar</button>
+      </div>
+      <div class="shop-slot slot-yellow">
+        <div class="shop-tag">Sobre dorado</div>
+        <div class="shop-pedestal"><div id="pack-yellow-art" class="pk-pack pk-yellow"></div></div>
+        <ul id="pack-yellow-odds" class="shop-odds"></ul>
+        <div class="shop-own">Tienes <img class="px-mini tk-y" alt=""> <b id="pack-yellow-tk">0</b></div>
+        <button id="btn-pack-yellow-tk" class="shop-btn shop-btn-y">Canjear 1 <img class="px-mini tk-y" alt=""></button>
+        <button id="btn-pack-yellow-coin" class="shop-btn shop-btn-c">Comprar</button>
       </div>
       <div class="shop-slot slot-purple">
         <div class="shop-tag">Sobre épico</div>
@@ -628,6 +631,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=340"></script>
+  <script src="app.js?v=341"></script>
 </body>
 </html>
