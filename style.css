@@ -4971,3 +4971,15 @@ html body .overlay .rl-rr-row > .reroll-btn.on .rr-left{ font-size: 0 !important
 .tut-gacha .tg-myth .pk-card{ zoom: .55; }
 .tut-gacha .tg-f img{ width: 32px !important; height: 32px !important; max-width: none; object-fit: contain; }
 .tut-gacha .tg-f em img, .tut-gacha .tg-f em svg{ width: 16px !important; height: 16px !important; }
+
+/* ---- comprar fichas con monedas (debajo de Girar) ---- */
+.gp-buy{ display:flex; align-items:center; gap: 8px; margin-top: 14px; }
+.gp-buy-t{ display:flex; align-items:center; gap: 4px; font-size: 13px; font-weight: 800; color:#cfe0ff; white-space: nowrap; }
+.gp-buy-t img{ image-rendering: pixelated; }
+.gp-buyb{ flex: 1; position: relative; min-height: 38px; padding: 8px 10px !important; font-size: 15px !important; overflow: visible !important; clip-path: none !important; display:flex; align-items:center; justify-content:center; gap: 6px; }
+.gp-buyb span{ display:flex; align-items:center; gap: 3px; font-size: 13px; }
+.gp-buyb:disabled{ filter: grayscale(.8) brightness(.7); cursor: not-allowed; }
+.gp-off{ position:absolute; top: -10px; right: 4px; z-index: 2; font-style: normal; font-size: 10px; font-weight: 900; color:#3a2200; background:#ffe14a; padding: 1px 5px; clip-path: var(--px-cut-s); }
+.gp-type.gp-bought{ animation: gpBought .45s steps(4); }
+@keyframes gpBought{ 0%{ transform: translateY(0); } 40%{ transform: translateY(-6px) scale(1.03); } 100%{ transform: none; } }
+.gp-buyb .gp-off{ font: 900 12px/1 Inter, sans-serif; text-shadow: none; letter-spacing: 0; padding: 3px 6px; top: -12px; right: 6px; box-shadow: 0 0 0 2px #3a2200; }
